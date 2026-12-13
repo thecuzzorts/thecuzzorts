@@ -10,6 +10,6 @@ var provincesVisitedJosh = {
 	"CA-ON": 1,
 	"CA-PE": 0,
 	"CA-QC": 0,
-	"CA-SK": 0,
+	"CA-SK": 1,
 	"CA-YT": 0
 };
