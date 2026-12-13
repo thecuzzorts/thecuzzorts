@@ -49,6 +49,7 @@ var parksVisitedPoppy = {
   "grand-canyon": 0,
   "petrified-forest": 0,
   "saguaro": 0,
+  "chiricahua": 0,
   "arches": 0,
   "bryce-canyon": 0,
   "canyonlands": 0,
