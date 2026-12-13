@@ -1172,7 +1172,7 @@
       setRing('qs-parks', intersection(
         [parksVisitedJosh, parksVisitedSam, parksVisitedEllie, parksVisitedTilly, parksVisitedPoppy],
         function (k, v) { return v === 1; }
-      ), 64);
+      ), Object.keys(parksVisitedJosh).length);
 
       setRing('qs-disney', intersection(
         [disneyVisitedJosh, disneyVisitedSam, disneyVisitedEllie, disneyVisitedTilly, disneyVisitedPoppy],

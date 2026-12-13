@@ -6,7 +6,8 @@
 
   var TERRITORIES = { PR:1, VI:1, SX:1, GU:1, AS:1, MP:1 };
   var TOTAL_STATES = 50;
-  var TOTAL_PARKS  = 63;
+  // Counted from the visit list, so a newly designated park updates every total.
+  var TOTAL_PARKS  = Object.keys(parksVisitedJosh).length;
   var DISNEY_TOTAL = 12;
   var TOTAL_COUNTRIES = 197; // matches the homepage quick-stat's Countries ring
 
@@ -210,6 +211,7 @@
     set('h-states',       famStates);
     set('h-states-sub',   (TOTAL_STATES - famStates) + ' states remaining');
     setRingPct('h-states', famStates, TOTAL_STATES);
+    document.querySelectorAll('.parks-total').forEach(function (el) { el.textContent = TOTAL_PARKS; });
     set('h-parks',        famParks);
     set('h-parks-sub',    (TOTAL_PARKS - famParks) + ' on the bucket list');
     setRingPct('h-parks', famParks, TOTAL_PARKS);
