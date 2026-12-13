@@ -25,7 +25,7 @@
     { id: 'poppy', name: 'Poppy', color: '#d9259a' }
   ];
 
-  // ---- All 63 US National Parks by region -----------
+  // ---- All US National Parks by region -----------
   var PARKS_REGIONS = [
     {
       region: 'Northeast',
@@ -92,6 +92,7 @@
         { id: 'grand-canyon',     name: 'Grand Canyon',     state: 'Arizona',             lat: 36.1069, lng: -112.1129 },
         { id: 'petrified-forest', name: 'Petrified Forest', state: 'Arizona',             lat: 35.0656, lng: -109.7792 },
         { id: 'saguaro',          name: 'Saguaro',          state: 'Arizona',             lat: 32.2967, lng: -111.1666 },
+        { id: 'chiricahua',       name: 'Chiricahua',       state: 'Arizona',             lat: 32.0067, lng: -109.3565 },
         { id: 'arches',           name: 'Arches',           state: 'Utah',                lat: 38.7331, lng: -109.5925 },
         { id: 'bryce-canyon',     name: 'Bryce Canyon',     state: 'Utah',                lat: 37.5930, lng: -112.1871 },
         { id: 'canyonlands',      name: 'Canyonlands',      state: 'Utah',                lat: 38.2000, lng: -109.9300 },
@@ -147,7 +148,8 @@
     }
   ];
 
-  var TOTAL_PARKS = 63;
+  // Counted from the list, so adding a park there updates every total.
+  var TOTAL_PARKS = PARKS_REGIONS.reduce(function (n, r) { return n + r.parks.length; }, 0);
 
   // ---- Load person data from global vars ------------
   function getPersonData(id) {
